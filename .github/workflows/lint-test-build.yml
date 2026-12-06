@@ -24,7 +24,7 @@ jobs:
         with:
           verbose: true
 
-      - uses: psf/black@stable
+      - uses: psf/black@d90b523343f036139c25bec90a5f3cc13945b33f # stable
         with:
           options: "--check --verbose"
 
