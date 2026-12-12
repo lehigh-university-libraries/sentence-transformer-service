@@ -1,4 +1,4 @@
-FROM ghcr.io/lehigh-university-libraries/python3.13:main@sha256:90ea476591cd5f617744dbd08d4152504300c96cc17deefc158037a9c4e14790
+FROM ghcr.io/lehigh-university-libraries/python3.13:main@sha256:9ed5bd8aa65a8dbb4e351ab2dc9fdec3bd441bf5c4691d9d0d72e738bdda1e59
 
 COPY requirements.txt /app
 RUN uv pip install \
